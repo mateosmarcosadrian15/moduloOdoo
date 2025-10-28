@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hotel_hotel,hotel.cliente,model_hotel_cliente,base.group_user,1,1,1,1
+access_hotel_hotel,hotel.habitaciones,model_hotel_habitaciones,base.group_user,1,1,1,1
+access_hotel_hotel,hotel.reservas,model_hotel_reservas,base.group_user,1,1,1,1
